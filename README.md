@@ -8,6 +8,7 @@
 
 [![Moshi FREE](https://img.shields.io/badge/Moshi-100%25%20FREE-10b981?style=for-the-badge)](https://github.com/AlexGridin/Moshi/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0f172a?style=for-the-badge)](https://github.com/AlexGridin/Moshi)
+[![Telegram](https://img.shields.io/badge/Telegram-%40AlxeGridin-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AlxeGridin)
 
 </div>
 
